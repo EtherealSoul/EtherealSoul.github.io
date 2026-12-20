@@ -120,3 +120,12 @@ For technical support and questions: **jared.smythe.innovation@gmail.com**
 ---
 
 *Midi Mind transforms MIDI in real-time with professional reliability and creative flexibility. From simple channel routing to complex algorithmic processing, unlock new possibilities in your MIDI workflow.*
+
+---
+
+## More from EtherealSoul
+
+<a href="unlit/"><img src="unlit/images/icon.png" alt="Unlit app icon" style="width: 72px; border-radius: 16px;"></a>
+
+### 🔦 Unlit: Find Your Way Back
+**[→ Unlit](unlit/)** - A memory game in the dark, for iPhone and iPad. The lights lead you in; then they go out, and you find your way back from memory.
