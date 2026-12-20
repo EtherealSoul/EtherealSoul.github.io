@@ -1,7 +1,3 @@
----
-title: EtherealSoul
----
-
 Apps for music makers and players, for iPhone and iPad.
 
 ## Contents
