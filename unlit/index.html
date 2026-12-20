@@ -1,26 +1,88 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Unlit Support</title><style>
-  :root { --bg:#ffffff; --fg:#0f172a; --muted:#64748b; --line:#e2e8f0; --link:#2563eb; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0f172a; --fg:#f1f5f9; --muted:#94a3b8; --line:#334155; --link:#60a5fa; } }
+<title>Unlit: Find Your Way Back · a memory game in the dark</title>
+<meta name="description" content="The lights lead you in. Then they go out. Find your way back through a dark, forgotten building from memory. For iPhone and iPad.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Unlit: Find Your Way Back">
+<meta property="og:description" content="The lights lead you in. Then they go out. Find your way back from memory. For iPhone and iPad.">
+<meta property="og:url" content="https://etherealsoul.github.io/unlit/">
+<meta property="og:image" content="https://etherealsoul.github.io/unlit/images/shot-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icon.png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<style>
+  :root { --bg:#08090b; --panel:#121418; --fg:#ece8e1; --muted:#9a968f; --line:#24272d; --glow:#f2c879; --link:#f2c879; }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body { margin:0; background:var(--bg); color:var(--fg); font: 17px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
-  header { display:flex; align-items:center; gap:16px; margin-bottom: 8px; }
-  header img { width:72px; height:72px; border-radius:16px; }
-  h1 { font-size: 2rem; margin: 0; } h2 { margin-top: 2rem; font-size: 1.25rem; }
-  p.tag { color: var(--muted); margin: 0; }
-  a { color: var(--link); } nav a { margin-right: 16px; }
+  a { color: var(--link); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  nav.top { display:flex; gap:20px; justify-content:flex-end; padding: 18px 20px 0; max-width:1040px; margin:0 auto; font-size:0.95rem; }
+  nav.top a { color: var(--muted); text-decoration:none; } nav.top a:hover { color: var(--fg); }
+  .hero { text-align:center; padding: 56px 20px 40px;
+          background: radial-gradient(ellipse 60% 70% at 50% 0%, rgba(242,200,121,0.13), transparent 70%); }
+  .hero img.icon { width:120px; height:120px; border-radius:27px; box-shadow: 0 0 60px rgba(242,200,121,0.25); }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height:1.1; margin: 24px 0 8px; letter-spacing:-0.01em; }
+  .hero .sub { font-size: clamp(1.1rem, 2.4vw, 1.4rem); color: var(--glow); margin:0 0 20px; }
+  .hero .pitch { max-width: 600px; margin: 0 auto 28px; color: var(--muted); }
+  .badge { display:inline-block; padding: 12px 22px; border-radius: 999px; border:1px solid var(--line); background: var(--panel);
+           color: var(--fg); text-decoration:none; font-weight:600; }
+  .badge small { display:block; font-weight:400; color:var(--muted); font-size:0.8rem; }
+  figure { margin:0; } figure img { display:block; width:100%; height:auto; border-radius:14px; border:1px solid var(--line); }
+  .lead { margin: 8px auto 64px; max-width: 960px; }
+  .beats { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin: 0 0 64px; }
+  .beat { background: var(--panel); border:1px solid var(--line); border-radius: 14px; padding: 22px; }
+  .beat .n { color: var(--glow); font-weight:700; font-size:0.85rem; letter-spacing:0.12em; text-transform:uppercase; }
+  .beat h3 { margin: 6px 0 6px; font-size:1.15rem; } .beat p { margin:0; color: var(--muted); }
+  h2.section { font-size: 1.5rem; margin: 0 0 20px; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } .lead { margin-bottom: 48px; }
+    nav.top { justify-content:center; gap:14px; font-size:0.85rem; } nav.top a { white-space:nowrap; } .hero { padding-top: 36px; } }
+  .note { color: var(--muted); font-size: 0.95rem; text-align:center; margin: 0 0 72px; }
+  .support { max-width: 720px; margin: 0 auto; padding: 0 20px 64px; border-top:1px solid var(--line); }
+  .support h2 { margin-top: 2rem; font-size: 1.25rem; }
+  .support h2.top { font-size:1.6rem; margin-top: 48px; }
   ol, ul { padding-left: 1.4em; } li { margin: 0.3em 0; }
   hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
   footer { color: var(--muted); font-size: 0.9rem; }
 </style></head>
-<body><main>
-<header><div><h1>Unlit Support</h1><p class="tag">Unlit: Find Your Way Back, a memory game in the dark, for iPhone and iPad</p></div></header>
-<nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="../">EtherealSoul</a></nav><hr>
+<body>
+<nav class="top"><a href="#play">How it plays</a><a href="#shots">Screenshots</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></nav>
 
-<p>Unlit is a first-person memory game. A trail of light on the floor leads you through a building's rooms to the far end. Then the power fails, and you find your way back to the start in the dark, from memory.</p>
+<section class="hero">
+  <img class="icon" src="images/icon.png" alt="The Unlit app icon: a lit doorway at the end of a dark corridor">
+  <h1>Unlit: Find Your Way Back</h1>
+  <p class="sub">Lights out. Remember the way.</p>
+  <p class="pitch">A trail of light leads you through a building nobody uses any more. At the far end the power fails, and you have to find your way back to the start: in the dark, from memory.</p>
+  <!-- When the app is live, make this a link to https://apps.apple.com/app/id6849697914 -->
+  <span class="badge">Coming soon to the App Store<small>For iPhone and iPad · free to play</small></span>
+</section>
 
+<div class="wrap">
+  <figure class="lead"><img src="images/shot-1.jpg" width="1400" height="644" alt="Something walks the dark: a tall figure in a doorway, lit by a red flare"></figure>
+
+  <section id="play">
+    <h2 class="section">How it plays</h2>
+    <div class="beats">
+      <div class="beat"><div class="n">One</div><h3>The lights lead you in</h3><p>Follow the trail of light through room after room: a mall at Christmas, an empty pool, catacombs, a cubicle farm. Every room has more than one door. Remember the ones you take.</p></div>
+      <div class="beat"><div class="n">Two</div><h3>Then they go out</h3><p>At the far end the power fails, room by room. All you have is a few matches, a flare or two, and whatever you noticed on the way in.</p></div>
+      <div class="beat"><div class="n">Three</div><h3>Find your way back</h3><p>Something tall moves through the dark rooms. Get back to where you started, or find one of the three hidden safe rooms it cannot enter.</p></div>
+    </div>
+  </section>
+
+  <section id="shots">
+    <h2 class="section">Screenshots</h2>
+    <div class="grid">
+      <figure><img src="images/shot-2.jpg" width="1400" height="644" loading="lazy" alt="The lights lead you in: a mall courtyard decorated for Christmas, a trail of light on the floor"></figure>
+      <figure><img src="images/shot-3.jpg" width="1400" height="644" loading="lazy" alt="Then they go out: the same mall in the dark, lit by a struck match"></figure>
+      <figure><img src="images/shot-4.jpg" width="1400" height="644" loading="lazy" alt="Every room is a landmark: catacombs with the trail of light leading on"></figure>
+      <figure><img src="images/shot-5.jpg" width="1400" height="644" loading="lazy" alt="Three hidden safe rooms in every building: inside a hidden safe room"></figure>
+    </div>
+    <p class="note">A new building every level. Best played with headphones. Contains horror themes and sudden scares.</p>
+  </section>
+</div>
+
+<main class="support" id="support">
+<h2 class="top">Support</h2>
 <h2>How to play</h2>
 <ol>
 <li><strong>Walk:</strong> tap a door to walk through it, or use the walking stick in the lower left. <strong>Drag</strong> to look around; <strong>pinch</strong> to look closer.</li>
@@ -46,5 +108,5 @@
 <h2>Contact</h2>
 <p>Bugs, ideas, and questions: <a href="mailto:smythe.jared@gmail.com">smythe.jared@gmail.com</a>.</p>
 
-<hr><footer>© 2026 Jared Smythe · EtherealSoul · <a href="privacy.html">Privacy Policy</a></footer>
+<hr><footer>© 2026 Jared Smythe · EtherealSoul · <a href="privacy.html">Privacy Policy</a> · <a href="../">More from EtherealSoul</a></footer>
 </main></body></html>
