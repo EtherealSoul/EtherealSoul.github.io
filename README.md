@@ -140,25 +140,25 @@ For technical support and questions: **jared.smythe.innovation@gmail.com**
 ## More apps
 
 <a id="midiloom"></a>
-### <img src="midiloom/icon.png" alt="" style="width: 48px; height: 48px; border-radius: 11px; object-fit: cover;"> MidiLoom
+### <img src="midiloom/icon.png" alt="" style="width: 48px; height: 48px; border-radius: 11px; object-fit: cover; vertical-align: middle; margin-right: 10px;"> MidiLoom
 A visual MIDI processor for iPad. Build a graph of nodes on a canvas to route, filter, transform and generate MIDI between your USB and Bluetooth devices, other apps and its built-in sounds, in real time.
 
 **[App Store](https://apps.apple.com/us/app/midiloom/id6755164197)** · **[Support](midiloom/)**
 
 <a id="loopsong"></a>
-### <img src="loopsong/icon.png" alt="" style="width: 48px; height: 48px; border-radius: 11px; object-fit: cover;"> LoopSong
+### <img src="loopsong/icon.png" alt="" style="width: 48px; height: 48px; border-radius: 11px; object-fit: cover; vertical-align: middle; margin-right: 10px;"> LoopSong
 A song-structured live looper for iPad.
 
 **[App Store](https://apps.apple.com/us/app/loopsong/id6813758592)** · **[Support](loopsong/)**
 
 <a id="mazemage"></a>
-### <img src="mazemage/icon.png" alt="" style="width: 48px; height: 48px; border-radius: 11px; object-fit: cover;"> MazeMage: Labyrinth Puzzle
+### <img src="mazemage/icon.png" alt="" style="width: 48px; height: 48px; border-radius: 11px; object-fit: cover; vertical-align: middle; margin-right: 10px;"> MazeMage: Labyrinth Puzzle
 Guide your mage from the start to the glowing portal before time runs out, gathering coins and treasure along the way. Coins buy permanent upgrades and one-use abilities, and weekly mazes put you on a leaderboard. For iPhone and iPad.
 
 **[App Store](https://apps.apple.com/us/app/mazemage-labyrinth-puzzle/id6814596604)** · **[Support](mazemage/)**
 
 <a id="unlit"></a>
-### <img src="unlit/images/icon.png" alt="" style="width: 48px; height: 48px; border-radius: 11px; object-fit: cover;"> Unlit: Find Your Way Back
+### <img src="unlit/images/icon.png" alt="" style="width: 48px; height: 48px; border-radius: 11px; object-fit: cover; vertical-align: middle; margin-right: 10px;"> Unlit: Find Your Way Back
 A memory game in the dark, for iPhone and iPad. The lights lead you in; then they go out, and you find your way back from memory. Coming soon to the App Store.
 
 **[Website](unlit/)**
